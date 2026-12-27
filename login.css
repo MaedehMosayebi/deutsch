@@ -1,0 +1,5 @@
+.lg { min-height:100vh; box-sizing:border-box; display:grid; align-content:center; justify-items:center; padding:24px; background:#dfe6e8; font:18px/1.5 "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; color:#1c2333; }
+body:has(.lg) { margin:0; } .lg form { width:100%; max-width:380px; box-sizing:border-box; background:#fff; border-radius:14px; padding:28px; display:grid; gap:6px; } .lg form[hidden] { display:none; }
+.lg h1 { margin:0 0 14px; font-size:30px; } .lg label { font-weight:600; } .lg input:not([type=checkbox]) { font:inherit; padding:12px; border:1px solid #9aa3b5; border-radius:8px; margin-bottom:10px; width:100%; box-sizing:border-box; }
+.lg .lg-keep { font-weight:400; display:flex; gap:10px; align-items:center; margin-bottom:12px; } .lg .lg-keep input { width:20px; height:20px; } .lg button { font:inherit; font-weight:600; padding:13px; border:0; border-radius:10px; background:#3535a3; color:#fff; cursor:pointer; } .lg button:disabled { opacity:.6; }
+.lg p { max-width:380px; text-align:center; min-height:54px; }
