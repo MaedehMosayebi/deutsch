@@ -121,7 +121,7 @@
   }
   const tell = (files) => new Promise((ok) => { const m = new MessageChannel(); m.port1.onmessage = ok; navigator.serviceWorker.controller.postMessage({ files }, [m.port2]); });
   async function open() {
-    msg('Opening your classroom…'); await worker(); P = await get('progress') || null;
+    msg('Opening your dashboard…'); await worker(); P = await get('progress') || null;
     try {
       const r = await gh('/git/trees/main?recursive=1'); if (r.status === 401 || r.status === 404) throw new Refused(); if (!r.ok) throw new Error('GitHub ' + r.status);
       const files = {}; (await r.json()).tree.forEach((x) => { if (x.type === 'blob' && (x.path.startsWith('app/') || x.path === 'data/course.json')) files[x.path] = x.sha; });
